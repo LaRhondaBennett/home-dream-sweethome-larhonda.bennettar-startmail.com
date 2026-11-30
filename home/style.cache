@@ -1,0 +1,19 @@
+/**
+* =================================================================================
+* LaRhonda's Style.cache
+* =================================================================================
+*/ 
+
+
+@import "../../.css/wal/color-purple-waybar.cache";
+
+* {
+ background-color: transparen; 
+  color: @foreground; 
+  border-bottom: 0; 
+  border-redious: 0;
+  font-family: JetBrins Mono';
+  font-size: 13 px;
+} 
+tooltip {
+  
